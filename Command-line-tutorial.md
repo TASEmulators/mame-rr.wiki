@@ -31,7 +31,7 @@ To run the game and immediately load savestate 3:
 
     mame raiden -state 3
 
-To run the game and a [Lua script](MAME-RR-Lua-Scripting-Functions):
+To run the game and a [Lua script](Lua-scripting-functions):
 
     mame raiden -lua myscript.lua
 
