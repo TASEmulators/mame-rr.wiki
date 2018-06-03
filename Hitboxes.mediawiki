@@ -1,6 +1,5 @@
 Instructions and index page for hitbox Lua scripts
 
-----
 = Introduction =
 
 Although the sprites on screen seem to interact directly with one another, 2D fighting games and other action games usually use unseen hitboxes to determine whether attacks connect or miss. These boxes can be made visible in MAME-rr and [http://code.google.com/p/fbarr/ FBA-rr] through the use of [LuaScriptingFunctions Lua scripting]. This information can help players improve their game and help people who don't play the games to appreciate how they work.
@@ -25,39 +24,36 @@ A pushbox cannot occupy the same space as another pushbox. Attempting to press t
 === Throw and Throwable ===
 A throwbox must touch the opponent's throwable box for the throw attempt to succeed. Throws are generally active for only one frame. Some games don't have designated throwable boxes and reuse the pushbox for this purpose.
 
-----
 = Usage =
 
 These scripts work with either parent and clone ROMs. Download the script file, load the appropriate ROM, launch a Lua window (ctrl-L by default), then browse for and run the .lua file. The ROM must be up to date for MAME-rr or FBA-rr, and may be out of date with respect to [http://mamedev.org/ mainline MAME].
 
-*The current versions can be downloaded from the [http://mame-rr.googlecode.com/svn/lua/ SVN repository].* Changes are trackable on the [http://code.google.com/p/mame-rr/updates/list update page] or by subscribing to the update feed.
+The current versions can be downloaded from the [http://mame-rr.googlecode.com/svn/lua/ SVN repository]. Changes are trackable on the [http://code.google.com/p/mame-rr/updates/list update page] or by subscribing to the update feed.
 
 The behavior can be modified by pressing Lua hotkeys. (The key bindings are assigned in the emulator settings.)
- # Hide or reveal all the graphics on the screen to show only the boxes. Default off.
- # Hide or reveal axis markers for characters and other objects. Default on.
- # Hide or reveal the centers of individual boxes. Default off.
- # Hide or reveal pushboxes. Default on.
- # Hide or reveal throwability boxes. Default off.
+# Hide or reveal all the graphics on the screen to show only the boxes. Default off.
+# Hide or reveal axis markers for characters and other objects. Default on.
+# Hide or reveal the centers of individual boxes. Default off.
+# Hide or reveal pushboxes. Default on.
+# Hide or reveal throwability boxes. Default off.
 
 The best way to get images is with the emulator's screenshot function (F12 by default).
 
-----
 == MAME-rr vs. FBA-rr ==
 Both emulators can show boxes, but they differ in usability and accuracy.
 
 MAME-rr advantages:
- * doesn't crash so much on loading savestates or loading new ROMs
- * doesn't demand so much CPU when displaying partially transparent boxes
- * more powerful cheat engine means a more reliable background removal procedure
- * no frame sync problems for CPS2 games
- * can use debugger breakpoints for games on any system, but this requires extra effort in coding and usage
+* doesn't crash so much on loading savestates or loading new ROMs
+* doesn't demand so much CPU when displaying partially transparent boxes
+* more powerful cheat engine means a more reliable background removal procedure
+* no frame sync problems for CPS2 games
+* can use debugger breakpoints for games on any system, but this requires extra effort in coding and usage
 
 FBA-rr advantages:
- * much better performance for CPS3 games
- * built-in Lua breakpoints for !NeoGeo, CPS1 and CPS2 systems
-   * This means only FBA can properly show throwboxes for the `sf2` and `cps2` scripts, and is required for the `garou` script.
+* much better performance for CPS3 games
+* built-in Lua breakpoints for !NeoGeo, CPS1 and CPS2 systems
+** This means only FBA can properly show throwboxes for the `sf2` and `cps2` scripts, and is required for the `garou` script.
 
-----
 == Background removal ==
 
 The game backgrounds can make the boxes harder to see. This can be offset by increasing the fill opacity of the boxes, but this in turn makes the character sprites harder to see. The ideal solution is to remove the backgrounds entirely. One way to do this is with "cheat" codes that prevent the background and HUD from being displayed by the game.
@@ -66,17 +62,17 @@ The game backgrounds can make the boxes harder to see. This can be offset by inc
 [https://raw.githubusercontent.com/TASVideos/mame-rr/master/pics/ssf2tblackbg.png]
 
 Here is how to get the codes working in MAME: 
- # Download the [http://www.mamecheat.co.uk/ latest official cheat pack].
- # Extract cheat.zip from the downloaded archive to the base MAME folder.
- # Run the ROM in MAME, find _Cheats_ from the main menu, and set the code to _On_.
+# Download the [http://www.mamecheat.co.uk/ latest official cheat pack].
+# Extract cheat.zip from the downloaded archive to the base MAME folder.
+# Run the ROM in MAME, find _Cheats_ from the main menu, and set the code to _On_.
 
 Other information:
- * The codes for some games need to be activated before the start of the match to remove the HUD.
- * The codes are designed to only affect the game while a match is in progress.
- * The effects of some codes are not fully reversible.
- * Most of the codes patch ROM data and will only work with parent sets, not clones.
- * The background color for !NeoGeo games can be adjusted by editing the color value in the codes.
- * It possible to convert codes for some, not all, games to work in FBA.
+* The codes for some games need to be activated before the start of the match to remove the HUD.
+* The codes are designed to only affect the game while a match is in progress.
+* The effects of some codes are not fully reversible.
+* Most of the codes patch ROM data and will only work with parent sets, not clones.
+* The background color for !NeoGeo games can be adjusted by editing the color value in the codes.
+* It possible to convert codes for some, not all, games to work in FBA.
 
 [https://raw.githubusercontent.com/TASVideos/mame-rr/master/pics/ssf2tnobg.png]
 
@@ -96,7 +92,6 @@ local globals = {
 	no_alpha             = true, --fill = 0x00, outline = 0xFF for all box types
 }
 
-----
 == Color customization ==
 
 Colors can be changed by editing the `box` values at the top of the script.
@@ -114,7 +109,6 @@ The `color` numbers are [http://www.w3schools.com/html/html_colors.asp RGB value
 
 The default colors are subject to change in future versions.
 
-----
 = Supported games =
 
 == sf2-hitboxes.lua ==
@@ -143,7 +137,6 @@ Attacks that hit a weakbox deal double damage. Weak boxes only appear in _Street
 ==== `air throwable` box ====
 This box is susceptible to air throws but not ground throws. The opposite is true for the normal throwable box.
 
-----
 == marvel-hitboxes.lua ==
 All of the Marvel/Versus games on the CPS-2 system.
 ||Parent ROM||Game||
@@ -167,7 +160,6 @@ FBA is needed to show the exact frames when throws are active and when pushboxes
 ==== `potential throw` box ====
 It's possible to show where the box would appear if a throw were attempted. This box type is fully transparent (invisible) by default and can be shown by increasing its opacity value. This is unnecessary since FBA can show the real throw attempts.
 
-----
 == cps2-hitboxes.lua ==
 All of the remaining CPS-2 fighting games, including the Street Fighter Alpha and Darkstalkers series.
 ||Parent ROM||Game||
@@ -205,7 +197,6 @@ FBA is required to show all throws in: sfa, sfa2, sfz2al, vsav, vhunt2, vsav2, c
 ==== `axis throw` box ====
 Air throws in sfa, sfa2 & sfz2al, and special ranged throws in nwarr grab at the opponent's axis instead of a box. 
 
-----
 == beatemup-hitboxes.lua ==
 Selected beat-em-up games on the CPS-2 system.
 ||Parent ROM||Game||
@@ -228,7 +219,6 @@ Selected beat-em-up games on the CPS-2 system.
 === Notes ===
 Non-character objects are colored as projectiles. Pushboxes are not used.
 
-----
 == kof-hitboxes.lua ==
 Most of the King of Fighters games on the !NeoGeo MVS system.
 ||Parent ROM||Game||
@@ -262,7 +252,6 @@ FBA is needed to show throwboxes in `kof94` and `kof95`. The the only `axis thro
 ==== `guard` box ====
 Attacks that hit a guardbox will be blocked, either by manually blocking, by an autoguard move, or by a special counter move.
 
-----
 == garou-hitboxes.lua ==
 The Garou Densetsu/Fatal Fury !NeoGeo series.
 ||Parent ROM||Game||
@@ -293,7 +282,6 @@ The backgrounds can be removed using the script itself by setting `no_background
 
 There are no throwability or projectile vulnerability boxes.
 
-----
 == cps3-hitboxes.lua ==
 The CPS3 games, excluding the Jojo titles.
 ||[http://www.progettoemma.net/gioco.php?game=redearth redearth]||Red Earth||
