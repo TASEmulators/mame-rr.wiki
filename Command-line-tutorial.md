@@ -1,6 +1,5 @@
 MAME is a command-line program. This page gives basic instructions on how to give it various commands.
 
-----
 # Getting started
 
 Open a command prompt. One way to do this is by clicking the windows **Start** button, then **Run...** Type `cmd` in the box and click **OK**.
