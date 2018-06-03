@@ -1,4 +1,4 @@
-![MAME-RR](../pics/316t.png)
+![MAME-RR](../../pics/316t.png)
 
 Mame-rr is a fork of MAME with rerecording capabilities, with was started by mz as an experiment and was of pre-alpha quality. It was later picked up by feos and made a bit more usable for general TASing, bumping the version to beta. 
 
