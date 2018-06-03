@@ -1,3 +1,5 @@
+![MAME-RR](../pics/316t.png)
+
 Mame-rr is a fork of MAME with rerecording capabilities, with was started by mz as an experiment and was of pre-alpha quality. It was later picked up by feos and made a bit more usable for general TASing, bumping the version to beta. 
 
 There are no plans to improve upon the MAME version which the rerecording fork is based on (0.139), aside from some occasional bug fixes. The longterm plan is to get rerecording added to original MAME instead. 
