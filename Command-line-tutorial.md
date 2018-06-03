@@ -19,7 +19,7 @@ Open **mame-rr.ini** in a text editor like Notepad and find the `rompath` line. 
     #
     rompath                   roms;E:\MAME\roms
 
-This file also controls many other options which are discussed in mame-rr/docs/config.txt docs\config.txt.
+This file also controls many other options which are discussed in [docs/config.txt](../../tree/master/mame-rr/docs/config.txt).
 
 # Launch commands
 
@@ -39,7 +39,7 @@ Options can be combined:
 
     mame raiden -state 3 -lua myscript.lua
 
-See [http://mame-rr.googlecode.com/svn/trunk/mame-rr/docs/config.txt docs\config.txt] for more.
+See [docs\config.txt](../../tree/master/mame-rr/docs/config.txt) for more.
 
 # Making an AVI
 
@@ -47,7 +47,7 @@ To run the game and record the audio & video to an AVI file, which will be put i
 
     mame raiden -aviwrite moviefile.avi
 
-Unlike [http://code.google.com/p/fbarr/wiki/MakingAVI FBA] and other emulators, there is no choice of codec available. The AVI is uncompressed RGB32 and will be very large. This may be unacceptable for long movies. You can get a much smaller result with this command:
+Unlike FBA and other emulators, there is no choice of codec available. The AVI is uncompressed RGB32 and will be very large. This may be unacceptable for long movies. You can get a much smaller result with this command:
 
     mame raiden -mngwrite mngfile.mng -wavwrite wavfile.wav
 
