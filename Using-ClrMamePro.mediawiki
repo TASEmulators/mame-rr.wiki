@@ -13,7 +13,6 @@ Another guide can be found here:
 
 [http://mamedev.emulab.it/clrmamepro/download.htm Download the program.] There are 32-bit and 64-bit flavors available, in installable (exe) and portable (zip) form. Install or extract it and run it.
 
-----
 = Create a new profile =
 
 [https://raw.githubusercontent.com/TASVideos/mame-rr/master/pics/profiler.png]
@@ -40,7 +39,6 @@ You still have to tell the program where your ROMs are, so click _Settings_ in t
 
 [https://raw.githubusercontent.com/TASVideos/mame-rr/master/pics/main-settings.png]
 
-----
 = Configure settings =
 
 [https://raw.githubusercontent.com/TASVideos/mame-rr/master/pics/settings.png]
@@ -53,7 +51,6 @@ Click the _X_ to return to the main menu. Click _Scanner_.
 
 [https://raw.githubusercontent.com/TASVideos/mame-rr/master/pics/main-scanner.png]
 
-----
 = Scan =
 
 [https://raw.githubusercontent.com/TASVideos/mame-rr/master/pics/scanner.png]
@@ -68,7 +65,6 @@ With _Ask before Fixing_ enabled, clrmamepro will stop to prompt you whenever it
 
 Click _New Scan_ to begin. This process may take awhile.
 
-----
 = Review the results =
 
 [https://raw.githubusercontent.com/TASVideos/mame-rr/master/pics/scanner-results.png]
@@ -87,7 +83,6 @@ Any unneeded files that were fixed were moved to the profile's backup folder, wh
 
 The initial scan creates a cachefile for the profile, which enables the _Scan_ button. Clicking this button skips the sets that had no problems and is faster than _New Scan_.
 
-----
 = Rebuilder =
 
 [https://raw.githubusercontent.com/TASVideos/mame-rr/master/pics/main-rebuilder.png]
@@ -110,12 +105,10 @@ After the rebuild, statistics are shown.
 
 You may wish to return to the Scanner to rescan the profile now. Click the left radio button in the lower-right corner of the window for a shortcut to switch over.
 
-----
 = Keeping multiple arcade profiles =
 
 Some ROMs may be different between different versions of MAME/FBA. If you need to run the same games on different versions, you may have to keep multiple versions of those games. Simply create a profile for each emulator and give them different ROM paths in their respective Settings.
 
-----
 = Other profiles =
 
 The techniques here can be used to keep track of other dats besides MAME. For example, [http://datomatic.no-intro.org/ no-intro] and [http://redump.org/ redump.org] maintain software databases via dat files, and FBA can create a dat for itself from the menu with _Misc > Generate dat file > XML !ClrMame Pro format > Generate dat_.
@@ -126,7 +119,6 @@ To add a dat, click _Add !DatFile_ in the profiler, then browse to the dat you o
 
 Click _NEW DATFILES_ in the pane on the left and then the new profile on the right. Click Load / Update to commence the same procedure as above.
 
-----
 = Updating profiles =
 
 Stay up to date with new versions of your profile.
