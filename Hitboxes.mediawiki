@@ -323,6 +323,3 @@ Copy and paste the line over to the debugger console and hit enter. Now all supp
 [https://raw.githubusercontent.com/TASVideos/mame-rr/master/pics/consoledebuggerbpcrop.png]
 
 The game may glitch up when the command is entered but this only happens once. Before quitting or unloading the ROM, enter `bpc` into the debugger console to clear any installed breaks, or else MAME will crash.
-
-----
-Errors or inconsistencies can be reported by leaving a comment to this page.
