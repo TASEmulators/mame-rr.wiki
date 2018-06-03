@@ -1,7 +1,5 @@
 Instructions and index page for fighting game info display script
 
-<wiki:toc max_depth="2" />
-
 = Introduction =
 
 This is a Lua script for fighting games that displays gameplay-relevant data on the screen in numerical form. It can use this data to draw colored bars for further illustration. This information is useful for studying game mechanics.
