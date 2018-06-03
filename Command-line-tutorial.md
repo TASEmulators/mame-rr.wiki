@@ -39,7 +39,7 @@ Options can be combined:
 
     mame raiden -state 3 -lua myscript.lua
 
-See [docs\config.txt](../../tree/master/mame-rr/docs/config.txt) for more.
+See [docs/config.txt](../../tree/master/mame-rr/docs/config.txt) for more.
 
 # Making an AVI
 
